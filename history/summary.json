@@ -48,17 +48,17 @@
     "url": "https://overpass.maprva.org/api/interpreter?data=node(1);out;",
     "icon": "https://icons.duckduckgo.com/ip3/overpass.maprva.org.ico",
     "slug": "overpass",
-    "status": "down",
-    "uptime": "98.18%",
-    "uptimeDay": "82.19%",
-    "uptimeWeek": "97.46%",
-    "uptimeMonth": "95.19%",
-    "uptimeYear": "98.18%",
-    "time": 945,
-    "timeDay": 5828,
-    "timeWeek": 8891,
-    "timeMonth": 2631,
-    "timeYear": 945,
+    "status": "up",
+    "uptime": "98.10%",
+    "uptimeDay": "81.88%",
+    "uptimeWeek": "94.87%",
+    "uptimeMonth": "94.59%",
+    "uptimeYear": "98.10%",
+    "time": 943,
+    "timeDay": 397,
+    "timeWeek": 7957,
+    "timeMonth": 2569,
+    "timeYear": 943,
     "dailyMinutesDown": {
       "2026-07-04": 658,
       "2026-07-17": 279,
@@ -77,7 +77,7 @@
       "2026-12-02": 856,
       "2026-12-01": 421,
       "2026-12-17": 256,
-      "2026-12-18": 0
+      "2026-12-18": 261
     }
   },
   {
