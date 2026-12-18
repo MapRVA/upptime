@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 239,
     "timeDay": 153,
-    "timeWeek": 183,
+    "timeWeek": 198,
     "timeMonth": 212,
     "timeYear": 239,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "99.45%",
     "time": 602,
     "timeDay": 649,
-    "timeWeek": 625,
+    "timeWeek": 616,
     "timeMonth": 647,
     "timeYear": 602,
     "dailyMinutesDown": {
@@ -48,15 +48,15 @@
     "url": "https://overpass.maprva.org/api/interpreter?data=node(1);out;",
     "icon": "https://icons.duckduckgo.com/ip3/overpass.maprva.org.ico",
     "slug": "overpass",
-    "status": "up",
-    "uptime": "98.17%",
-    "uptimeDay": "82.20%",
+    "status": "down",
+    "uptime": "98.18%",
+    "uptimeDay": "82.19%",
     "uptimeWeek": "97.46%",
     "uptimeMonth": "95.19%",
-    "uptimeYear": "98.17%",
+    "uptimeYear": "98.18%",
     "time": 945,
     "timeDay": 5828,
-    "timeWeek": 8171,
+    "timeWeek": 8891,
     "timeMonth": 2631,
     "timeYear": 945,
     "dailyMinutesDown": {
@@ -76,7 +76,8 @@
       "2026-11-29": 188,
       "2026-12-02": 856,
       "2026-12-01": 421,
-      "2026-12-17": 256
+      "2026-12-17": 256,
+      "2026-12-18": 0
     }
   },
   {
@@ -92,7 +93,7 @@
     "uptimeYear": "99.67%",
     "time": 460,
     "timeDay": 211,
-    "timeWeek": 295,
+    "timeWeek": 298,
     "timeMonth": 305,
     "timeYear": 460,
     "dailyMinutesDown": {
@@ -108,14 +109,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/cso.maprva.org.ico",
     "slug": "cso-proxy",
     "status": "up",
-    "uptime": "92.95%",
+    "uptime": "92.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "92.95%",
+    "uptimeYear": "92.97%",
     "time": 613,
     "timeDay": 939,
-    "timeWeek": 769,
+    "timeWeek": 747,
     "timeMonth": 909,
     "timeYear": 613,
     "dailyMinutesDown": {
